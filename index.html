@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Yuchai — дизельные генераторы</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FAVICON -->
+    <link rel="apple-touch-icon-precomposed" sizes="57x57" href="/img/favicon/apple-touch-icon-57x57.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/img/favicon/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="/img/favicon/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/img/favicon/apple-touch-icon-144x144.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="60x60" href="/img/favicon/apple-touch-icon-60x60.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/img/favicon/apple-touch-icon-120x120.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="76x76" href="/img/favicon/apple-touch-icon-76x76.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/img/favicon/apple-touch-icon-152x152.png" />
+    <link rel="icon" type="image/png" href="/img/favicon/favicon-196x196.png" sizes="196x196" />
+    <link rel="icon" type="image/png" href="/img/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/png" href="/img/favicon/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="/img/favicon/favicon-16x16.png" sizes="16x16" />
+    <link rel="icon" type="image/png" href="/img/favicon/favicon-128.png" sizes="128x128" />
+    <meta name="application-name" content="&nbsp;"/>
+    <meta name="msapplication-TileColor" content="#FFFFFF" />
+    <meta name="msapplication-TileImage" content="mstile-144x144.png" />
+    <meta name="msapplication-square70x70logo" content="mstile-70x70.png" />
+    <meta name="msapplication-square150x150logo" content="mstile-150x150.png" />
+    <meta name="msapplication-wide310x150logo" content="mstile-310x150.png" />
+    <meta name="msapplication-square310x310logo" content="mstile-310x310.png" />
+
+    <!-- OG Meta -->
+    <meta property="og:title" content="Yuchai">
+    <meta property="og:description" content="Дизельные генераторы от 20 до 3000 кВт">
+    <meta property="og:image" content="/img/og-meta.png" href="/img/og-meta.png">
+    <meta property="og:url" content="https://yuchai.thequark.dev">
+    <meta property="og:type" content="website">
+
+    <!-- Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                fontFamily: {
+                    inter: ['Inter', 'sans-serif'],
+                    interTight: ['Inter Tight', 'sans-serif']
+                },
+                extend: {
+                    colors: {
+                        primary: '#191919',
+                        secondary: '#393939',
+                        accent: '#F9F9F9',
+                        accent2: '#327DE1'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="max-w-[1920px] mx-auto text-sm leading-[140%] text-secondary font-inter">
+
+    <!-- HEADER -->
+    <header class="py-0 main-container">
+        <div class="flex items-center justify-between py-6">
+            <div class="w-[104px] md:w-[144px] xl:w-[168px]">
+                <img src="/img/logo-main.png" alt="Yuchai">
+            </div>
+            <nav class="nav-menu bg-white lg:bg-transparent z-[99] lg:z-auto fixed lg:relative w-full lg:w-auto h-full lg:h-auto top-[58px] left-0 lg:top-auto lg:left-auto -translate-x-full lg:translate-x-0 transition-all duration-300 ease-leaner opacity-0 lg:opacity-100 flex flex-col lg:flex-row py-20 lg:py-0 items-center gap-6 xl:gap-[50px] text-[15px] leading-[140%] font-medium">
+                <a class="link" href="#about">О компании</a>
+                <a class="link" href="#leasing">Лизинг</a>
+                <a class="link" href="#benefits">Преимущества</a>
+                <a class="link" href="#models">Модели</a>
+                <a class="link" href="#review">Отзывы</a>
+                <a class="link" href="#order">Как заказать</a>
+            </nav>
+            <button class="btn-primary hidden lg:block">Хочу звонок</button>
+            <button class="btn-burger flex lg:hidden">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="py-0">
+        <div class="relative">
+            <div class="w-full h-full">
+                <img class="rounded-[24px]" src="/img/hero.png" alt="Yuchai Дизельные генераторы от 20 до 3000 кВт">
+            </div>
+            <div class="absolute top-[40px] md:top-[120px] left-0 w-full h-full flex flex-col items-center gap-5 md:gap-10">
+                <h1 class="text-[28px] md:text-[56px] leading-[120%] text-white font-semibold font-interTight max-w-[90%] md:max-w-[621px] text-center">Дизельные генераторы от 20 до 3000 кВт</h1>
+                <button class="btn-primary">Хочу звонок</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2 class="title">Мировой лидер <br class="md:hidden">в производстве двигателей</h2>
+        <div class="flex flex-wrap lg:flex-nowrap gap-5 h-auto lg:h-[640px] xl:h-[560px]">
+            <div class="w-full lg:w-2/3 flex flex-col gap-5 h-full">
+                <div class="card w-full h-1/2">
+                    <div class="relative z-[2]">
+                        <h4 class="subtitle mb-2">Масштабы производства</h4>
+                        <p>Yuchai производит более 600 000 двигателей в год и экспортирует продукцию в 180 стран мира, включая Россию, Турцию, Казахстан, страны Юго-Восточной Азии, Ближнего Востока, Африки и Латинской Америки</p>
+                    </div>
+                    <img class="z-[1] absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full object-contain" src="img/about-1.png" alt="Масштабы производства">
+                </div>
+                <div class="card w-full h-1/2 flex flex-col lg:flex-row items-end lg:items-start gap-5 lg:gap-[56px]">
+                    <div class="relative z-[2]">
+                        <h4 class="subtitle mb-2">500 крупнейших <br>предприятий <span class="text-[#C70039]">Китая</span></h4>
+                        <p>Yuchai Group отмечена 6 государственными наградами и неоднократно входила в такие престижные рейтинги, как «100 крупнейших поставщиков автомобильных комплектующих в мире» и «100 крупнейших предприятий машиностроительной отрасли Китая»</p>
+                    </div>
+                    <img class="w-[120px] lg:w-auto h-fit" src="img/about-2.png" alt="500 крупнейших предприятий Китая">
+                </div>
+            </div>
+            <div class="w-full lg:w-1/3 h-full">
+                <div class="card w-full h-full flex flex-col items-center gap-[18px]">
+                    <div class="relative z-[2]">
+                        <h4 class="subtitle mb-2"><span class="text-accent2">Yuchai</span> - промышленный стандарт</h4>
+                        <p>Двигатели Yuchai широко используются в дизельных генераторах благодаря надежности, устойчивости к нагрузкам, тихой работе и способности запускаться даже при низких температурах. Такие установки подходят как для резервного электроснабжения, так и для непрерывной работы на промышленных объектах, в сельском хозяйстве, ЖКХ и на стройках</p>
+                    </div>
+                    <img class="w-[240px] lg:w-auto" src="img/about-3.png" alt="Yuchai - промышленный стандарт ">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEASING -->
+    <section id="leasing">
+        <h2 class="title">Условия и требования <br class="md:hidden">по лизингу</h2>
+        <div class="mt-[60px] flex flex-col lg:flex-row items-center gap-5 h-auto lg:h-[264px]">
+            <div class="flex flex-wrap w-full lg:w-2/5 gap-5 h-full">
+                <div class="card w-full py-5 h-[calc(50%-10px)]">
+                    <h3 class="text-[28px] xl:text-[36px] leading-[140%] font-semibold font-interTight text-primary mb-2">от 1 года до 5 лет</h3>
+                    <p>срок финансирования</p>
+                </div>
+                <div class="card w-[calc(50%-10px)] py-5 h-[calc(50%-10px)]">
+                    <h3 class="text-[28px] xl:text-[36px] leading-[140%] font-semibold font-interTight text-primary mb-2">20%</h3>
+                    <p>первоначальный взнос</p>
+                </div>
+                <div class="card w-[calc(50%-10px)] py-5 h-[calc(50%-10px)]">
+                    <h3 class="text-[28px] xl:text-[36px] leading-[140%] font-semibold font-interTight text-primary mb-2">1%</h3>
+                    <p>комиссия от стоимости</p>
+                </div>
+            </div>
+            <div class="card flex flex-col w-full lg:w-[23%] py-5 h-full bg-accent2 text-white">
+                <h3 class="text-[28px] xl:text-[36px] leading-[140%] font-semibold font-interTight">от 23.6%</h3>
+                <p>ставка вознаграждения</p>
+                <img class="absolute bottom-0 right-0 lg:right-auto" src="img/leasing.png" alt="ставка вознаграждения">
+            </div>
+            <div class="card flex flex-col w-full lg:w-[32%] py-5 h-full">
+                <h3 class="text-[28px] xl:text-[36px] leading-[140%] font-semibold font-interTight text-primary">Требования</h3>
+                <ul class="flex flex-col gap-2.5 mt-4">
+                    <li class="flex items-center gap-1">
+                        <img src="img/check.png" alt="">
+                        <p>Действующий бизнес</p>
+                    </li>
+                    <li class="flex items-center gap-1">
+                        <img src="img/check.png" alt="">
+                        <p>Финансовая устойчивость</p>
+                    </li>
+                    <li class="flex items-center gap-1">
+                        <img src="img/check.png" alt="">
+                        <p>Положительная кредитная история</p>
+                    </li>
+                </ul>
+                <button class="btn-primary btn-icon w-fit flex items-center gap-2.5 mt-[30px]">
+                    <span>Получить консультацию</span>
+                    <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0.5 7.00003L13.5 7.00003M13.5 7.00003L7 0.50003M13.5 7.00003L7 13.5" stroke="#327DE1" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section id="benefits">
+        <h2 class="title">Преимущества</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="card">
+                <img class="mb-4" src="img/ben-1.png" alt="Гарантия">
+                <h4 class="subtitle mb-2.5">Гарантия</h4>
+                <p>Срок гарантии на все модели дизельных генераторов Yuchai составляет 12 месяцев или 1000 моточасов</p>
+            </div>
+            <div class="card">
+                <img class="mb-4" src="img/ben-2.png" alt="Сервис">
+                <h4 class="subtitle mb-2.5">Сервис</h4>
+                <p>Официальный сервис Yuchai работает по всему Казахстану в соответствии с единым стандартом обслуживания</p>
+            </div>
+            <div class="card">
+                <img class="mb-4" src="img/ben-3.png" alt="Запчасти">
+                <h4 class="subtitle mb-2.5">Запчасти</h4>
+                <p>Оригинальные запчасти от завода-производителя Yuchai - это гарантия того, что ваш объект не будет простаивать, пока где-то ищут подходящую деталь </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODELS (СЛАЙДЕР) -->
+    <section id="models">
+        <h2 class="title">Модели</h2>
+        <div class="relative">
+            <div class="swiper swiper-models">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD30Y 20 кВт</h4>
+                                <p>Для резервного питания домов и коммерческих объектов малой мощности, подбор зависит от фактического энергопотребления и режима работы</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-1(20).png" alt="ADD30Y 20 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD35Y 25 кВт</h4>
+                                <p>Универсальное решение для коттеджей, мини-отелей, СТО и складов</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-2(25).png" alt="ADD35Y 25 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD42Y 32 кВт</h4>
+                                <p>Для ферм, офисов и торговых точек с оборудованием, имеющим пусковые токи</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-3(32).png" alt="ADD42Y 32 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD55Y 40 кВт</h4>
+                                <p>Для объектов сферы услуг и туризма с длительными перебоями питания</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-4(40).png" alt="ADD55Y 40 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD70Y 50 кВт</h4>
+                                <p>Усиленный резерв для HoReCa, цехов и временных строительных площадок</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-5(50).png" alt="ADD70Y 50 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD330Y 250 кВт</h4>
+                                <p>Промышленный резерв для производств, гипермаркетов и городской инфраструктуры: систем водоснабжения, теплосетей, связи и крупных зданий</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-6(250).png" alt="ADD330Y 250 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD440Y 320 кВт</h4>
+                                <p>Для насосных станций водоснабжения и пожарных систем с мощными электромоторами, резерв для бизнес-центров и коммерческих зданий</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-7(320).png" alt="ADD440Y 320 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD550Y 400 кВт</h4>
+                                <p>Для банков, расчетных и платежных центров, заводов и предприятий</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-8(400).png" alt="ADD550Y 400 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD700Y 500 кВт</h4>
+                                <p>Для логистических терминалов, вокзалов, депо и транспортных узлов</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-9(500).png" alt="ADD700Y 500 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD825Y 650 кВт</h4>
+                                <p>Дизельный генератор для дома или небольшого производства</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-10(650).png" alt="ADD825Y 650 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD1000Y 720 кВт</h4>
+                                <p>Для энергетики удаленных промышленных зон и сырьевых отраслей, питание дата-центров и цифровой инфраструктуры</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-11(720).png" alt="ADD1000Y 720 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD1250Y 900 кВт</h4>
+                                <p>Критический резерв для НПЗ, аэропортов и крупных промышленных линий, работа с высокими постоянными нагрузками</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-12(900).png" alt="ADD1250Y 900 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD1500Y 1200 кВт</h4>
+                                <p>Основной или резервный источник для тяжелой индустрии и сырьевых объектов</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-13(1200).png" alt="ADD1500Y 1200 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD1875Y 1500 кВт</h4>
+                                <p>Для металлургии, НПЗ и объектов государственного значения</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-14(1500).png" alt="ADD1875Y 1500 кВт">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card h-full flex flex-col justify-between">
+                            <div>
+                                <h4 class="subtitle mb-2">ADD2200Y 1760 кВт</h4>
+                                <p>Для региональных дата-центров, аэропортов и транспортных хабов</p>
+                            </div>
+                            <img class="mt-5 max-w-[70%] md:max-w-full mx-auto" src="img/model-15(1760).png" alt="ADD2200Y 1760 кВт">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-action">
+                <div class="swiper-pagination-navigation">
+                    <button class="swiper-button-prev"></button>
+                    <div class="swiper-pagination-dots"></div>
+                    <button class="swiper-button-next"></button>
+                </div>
+            </div>
+            <div class="swiper-pagination-fraction"></div>
+        </div>
+    </section>
+
+    <!-- REVIEW -->
+    <section id="review">
+        <h2 class="title">Отзывы</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="card flex flex-col justify-between gap-[33px]">
+                <div>
+                    <img class="mb-5" src="img/quote.png" alt="Производственная компания">
+                    <p>«Двигатель Yuchai поставили на линию, работает стабильно. Мощность держит без просадок, вибрации минимальные. За 8 месяцев ни одного сбоя».</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <img src="img/review-1.png" alt="Производственная компания">
+                    <p class="font-medium">Производственная компания</p>
+                </div>
+            </div>
+            <div class="card flex flex-col justify-between gap-[33px]">
+                <div>
+                    <img class="mb-5" src="img/quote.png" alt="Строительная компания">
+                    <p>«Брали ДГУ с движком Yuchai на объект. Мощность соответствует заявленной, работает ровно, шум приемлемый. Подключили несколько линий — справляется».</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <img src="img/review-1.png" alt="Строительная компания">
+                    <p class="font-medium">Строительная компания</p>
+                </div>
+            </div>
+            <div class="card flex flex-col justify-between gap-[33px]">
+                <div>
+                    <img class="mb-5" src="img/quote.png" alt="Фермерское предприятие">
+                    <p>«Работает ежедневно, нагрузки большие нареканий нет. Продавец все объяснил, документы и инструкции в комплекте имеются».</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <img src="img/review-1.png" alt="Фермерское предприятие">
+                    <p class="font-medium">Фермерское предприятие</p>
+                </div>
+            </div>
+            <div class="card flex flex-col justify-between gap-[33px]">
+                <div>
+                    <img class="mb-5" src="img/quote.png" alt="Производственный цех">
+                    <p>«Ставили генератор на двигателе Yuchai как основной источник питания т.к. ЛЭП здесь отсутствуют. Главная задача — бесперебойная работа линии, т.е. это постоянная высокая нагрузка высокая. Пока справляется, претензий нет».</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <img src="img/review-1.png" alt="Производственный цех">
+                    <p class="font-medium">Производственный цех</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORDER -->
+    <section id="order">
+        <h2 class="title">Как заказать?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="card pb-10 lg:pb-[90px]">
+                <img src="img/order-1.png" alt="Оставьте заявку">
+                <h4 class="subtitle mt-4 mb-2.5">Оставьте заявку</h4>
+                <p>На этом этапе мы проконсультируем вас и поможем с подбором генератора под ваши задачи</p>
+            </div>
+            <div class="card pb-10 lg:pb-[90px]">
+                <img src="img/order-2.png" alt="Консультация">
+                <h4 class="subtitle mt-4 mb-2.5">Консультация</h4>
+                <p>Мы перезвоним и проконсультируем, подберем генератор под именно ваш бюджет и цели</p>
+            </div>
+            <div class="card pb-10 lg:pb-[90px]">
+                <img src="img/order-3.png" alt="Оплата">
+                <h4 class="subtitle mt-4 mb-2.5">Оплата</h4>
+                <p>Есть 3 способа оплаты: счет на компанию, наличный расчет, безналичный расчет, покупка в лизинг и в рассрочку</p>
+            </div>
+            <div class="card pb-10 lg:pb-[90px]">
+                <img src="img/order-4.png" alt="Доставка">
+                <h4 class="subtitle mt-4 mb-2.5">Доставка</h4>
+                <p>Все модели всегда в наличии на складах по всему Казахстану</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section>
+        <h2 class="title"></h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2">
+            <div class="relative">
+                <img src="img/arrows.png" alt="" class="hidden lg:block">
+                <h2 class="title text-center lg:text-left w-full lg:w-max relative lg:absolute left-auto lg:left-1/2 top-auto lg:top-1/2 translate-x-0 lg:-translate-x-1/2 translate-y-0 lg:-translate-y-1/2 w-full">Подберем <span class="text-accent2">генератор</span> <br>под ваши задачи</h2>
+            </div>
+            <div class="flex justify-center">
+                <form action="" class="p-[30px] rounded-[24px] bg-accent w-[380px]">
+                    <input id="name" class="input mb-2" type="text" name="name" placeholder="Имя">
+                    <input id="phone" class="input mb-2" type="tel" name="phone" placeholder="Номер телефона">
+                    <textarea id="conmments" class="input" name="comments" rows="6" cols="1" placeholder="Кратко опишите объект и задачи, для которых нужен генератор"></textarea>
+                    <div class="flex items-center gap-2.5 my-4">
+                        <input class="checkbox" type="checkbox" name="call" id="call">
+                        <label class="cursor-pointer" for="call">Хочу звонок</label>
+                    </div>
+                    <button type="submit" class="btn-primary w-full">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="mt-[110px] py-5 flex justify-center bg-accent text-[#686868]">
+        <p>Yuchai 2025 - Все права защищены</p>
+    </footer>
+
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper('.swiper', {
+            slidesPerView: 3,
+            spaceBetween: 20,
+            loop: true,
+            pagination: {
+                el: '.swiper-pagination-dots',
+                type: 'bullets',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            on: {
+                slideChange: function () {
+                    const fractionEl = document.querySelector('.swiper-pagination-fraction');
+                    const totalSlides = document.querySelectorAll('.swiper-slide:not(.swiper-slide-duplicate)').length;
+                    fractionEl.textContent = `${this.realIndex + 1} / ${totalSlides}`;
+                }
+            },
+            breakpoints: {
+                1024: {
+                    slidesPerView: 3,
+                    spaceBetween: 20
+                },
+                768: {
+                    slidesPerView: 2,
+                    spaceBetween: 20
+                },
+                320: {
+                    slidesPerView: 1,
+                    spaceBetween: 0
+                }
+            }
+        });
+
+
+        const phoneInput = document.getElementById('phone');
+
+        phoneInput.addEventListener('input', onPhoneInput);
+        phoneInput.addEventListener('focus', onPhoneInput);
+        phoneInput.addEventListener('blur', onPhoneBlur);
+
+        function onPhoneInput(e) {
+            let input = e.target;
+            let value = input.value.replace(/\D/g, '');
+
+            // всегда начинается с 7
+            if (value.startsWith('8')) value = '7' + value.slice(1);
+            if (!value.startsWith('7')) value = '7' + value;
+
+            let formatted = '+7';
+
+            if (value.length > 1) {
+                formatted += ' (' + value.substring(1, 4);
+            }
+            if (value.length >= 4) {
+                formatted += ') ' + value.substring(4, 7);
+            }
+            if (value.length >= 7) {
+                formatted += ' ' + value.substring(7, 9);
+            }
+            if (value.length >= 9) {
+                formatted += ' ' + value.substring(9, 11);
+            }
+
+            input.value = formatted;
+        }
+
+        function onPhoneBlur(e) {
+            if (e.target.value.length < 18) {
+                e.target.value = '';
+            }
+        }
+
+        document.querySelector('.btn-burger').addEventListener('click', () => {
+            document.querySelector('.btn-burger').classList.toggle('active');
+            document.querySelector('.nav-menu').classList.toggle('-translate-x-full');
+            document.querySelector('.nav-menu').classList.toggle('opacity-100');
+            document.body.classList.toggle('no-scroll');
+        })
+    </script>
+
+</body>
+</html>
